@@ -69,4 +69,11 @@ public class UniqueWordsTest {
 
         assertEquals(1, words.count());
     }
+    @Test
+    void testEmptySet() {
+        UniqueWords words = new UniqueWords();
+
+        assertEquals(0, words.count());
+        assertFalse(words.contains("Java"));
+    }
 }
