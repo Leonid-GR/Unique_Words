@@ -32,5 +32,15 @@ public class UniqueWordsTest {
 
         assertFalse(words.contains("C++"));
     }
+    @Test
+    void testCount() {
+        UniqueWords words = new UniqueWords();
+
+        words.addWord("Java");
+        words.addWord("Python");
+        words.addWord("Java"); // дубликат
+
+        assertEquals(2, words.count());
+    }
 
 }
