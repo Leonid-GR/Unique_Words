@@ -60,4 +60,13 @@ public class UniqueWordsTest {
 
         assertEquals(1, words.count());
     }
+    @Test
+    void testAddDuplicateWord() {
+        UniqueWords words = new UniqueWords();
+
+        words.addWord("Java");
+        words.addWord("Java");
+
+        assertEquals(1, words.count());
+    }
 }
