@@ -14,4 +14,7 @@ public class UniqueWords {
     public boolean contains(String word) {
         return words.contains(word);
     }
+    public void removeWord(String word) {
+        words.remove(word);
+    }
 }
