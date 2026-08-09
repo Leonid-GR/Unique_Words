@@ -23,5 +23,14 @@ public class UniqueWordsTest {
         assertTrue(words.contains("Python"));
         assertFalse(words.contains("Java"));
     }
+    @Test
+    void testRemoveWord() {
+        UniqueWords words = new UniqueWords();
+
+        words.addWord("C++");
+        words.removeWord("C++");
+
+        assertFalse(words.contains("C++"));
+    }
 
 }
