@@ -11,4 +11,7 @@ public class UniqueWords {
     public void addWord(String word) {
         words.add(word);
     }
+    public boolean contains(String word) {
+        return words.contains(word);
+    }
 }
