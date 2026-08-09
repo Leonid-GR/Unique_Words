@@ -17,4 +17,7 @@ public class UniqueWords {
     public void removeWord(String word) {
         words.remove(word);
     }
+    public int count() {
+        return words.size();
+    }
 }
