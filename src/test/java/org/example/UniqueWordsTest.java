@@ -42,5 +42,14 @@ public class UniqueWordsTest {
 
         assertEquals(2, words.count());
     }
+    @Test
+    void testPrintAll() {
+        UniqueWords words = new UniqueWords();
+
+        words.addWord("Java");
+        words.addWord("Python");
+
+        assertDoesNotThrow(() -> words.printAll());
+    }
 
 }
