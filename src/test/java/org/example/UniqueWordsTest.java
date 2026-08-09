@@ -14,4 +14,14 @@ public class UniqueWordsTest {
 
         assertTrue(words.contains("Java"));
     }
+    @Test
+    void testContains() {
+        UniqueWords words = new UniqueWords();
+
+        words.addWord("Python");
+
+        assertTrue(words.contains("Python"));
+        assertFalse(words.contains("Java"));
+    }
+
 }
