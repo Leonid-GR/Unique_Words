@@ -51,5 +51,13 @@ public class UniqueWordsTest {
 
         assertDoesNotThrow(() -> words.printAll());
     }
+    @Test
+    void testRemoveNonExistingWord() {
+        UniqueWords words = new UniqueWords();
 
+        words.addWord("Java");
+        words.removeWord("Python");
+
+        assertEquals(1, words.count());
+    }
 }
